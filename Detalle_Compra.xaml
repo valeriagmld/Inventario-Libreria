@@ -1,0 +1,67 @@
+﻿<Window x:Class="Sistema_Inventario.Detalle_Compra"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Detalle Compra"
+        Height="500" Width="800"
+        Background="#F5F1EA"
+        WindowStyle="None"
+        
+        ResizeMode="NoResize"
+        WindowStartupLocation="CenterScreen">
+
+    <Grid Margin="20">
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="Detalle de Compra"
+                   FontSize="24"
+                   Margin="0,0,0,15"/>
+
+        <Border Grid.Row="1"
+                Background="#FAF8F5"
+                CornerRadius="10"
+                Padding="10">
+
+            <DataGrid x:Name="dgDetalle"
+                      IsReadOnly="True"
+                      AutoGenerateColumns="False"
+                      Background="White">
+
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="Libro" Binding="{Binding Libro}" Width="*"/>
+                    <DataGridTextColumn Header="Cantidad" Binding="{Binding Cantidad}" Width="100"/>
+                    <DataGridTextColumn Header="Precio" Binding="{Binding Precio}" Width="100"/>
+                    <DataGridTextColumn Header="Total" Binding="{Binding Subtotal}" Width="120"/>
+                </DataGrid.Columns>
+
+            </DataGrid>
+
+        </Border>
+
+        <Grid Grid.Row="2" Margin="0,15,0,0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+            </Grid.ColumnDefinitions>
+
+            <Button x:Name="btnCerrar" Content="Cerrar"
+                    Grid.Column="0"
+                    Width="120"
+                    Background="#E8A5A5"
+                    BorderBrush="Transparent"
+                    HorizontalAlignment="Left"
+                    Click="BtnCerrar_Click" Margin="0,-15,0,0"/>
+
+            <TextBlock x:Name="lblTotal"
+                       Grid.Column="1"
+                       FontSize="18"
+                       FontWeight="Bold"
+                       HorizontalAlignment="Right"/>
+        </Grid>
+
+    </Grid>
+</Window>

@@ -1,0 +1,32 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <ApplicationIcon>libro.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="fondoo.jpeg" />
+    <None Remove="inicio.png" />
+    <None Remove="WhatsApp Image 2026-03-21 at 10.56.42 PM.jpeg" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="libro.ico" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Data.SqlClient" Version="7.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Resource Include="fondoo.jpeg" />
+    <Resource Include="inicio.png" />
+    <Resource Include="WhatsApp Image 2026-03-21 at 10.56.42 PM.jpeg" />
+  </ItemGroup>
+
+</Project>

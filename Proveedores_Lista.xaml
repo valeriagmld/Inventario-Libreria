@@ -1,0 +1,68 @@
+﻿<Window x:Class="Sistema_Inventario.Proveedores_Lista"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Proveedores"
+        Height="550" Width="900"
+       
+        WindowStyle="None"
+        ResizeMode="NoResize"
+        Background="#F5F1EA"
+        WindowStartupLocation="CenterScreen">
+
+    <Grid Margin="20">
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="Proveedores"
+                   FontSize="26"
+                   FontFamily="Playfair Display"
+                   Foreground="#2B2B2B"
+                   Margin="0,0,0,15"/>
+
+        <Border Grid.Row="1"
+                Background="#FAF8F5"
+                CornerRadius="10"
+                Padding="10">
+
+            <DataGrid x:Name="dgProveedores"
+                      IsReadOnly="True"
+                      AutoGenerateColumns="False"
+                      Background="White"
+                      BorderBrush="#E0D8CF">
+
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="ID" Binding="{Binding Id}" Width="50"/>
+                    <DataGridTextColumn Header="Nombre" Binding="{Binding Nombre}" Width="*"/>
+                    <DataGridTextColumn Header="Empresa" Binding="{Binding Empresa}" Width="150"/>
+                    <DataGridTextColumn Header="Teléfono" Binding="{Binding Telefono}" Width="120"/>
+                    <DataGridTextColumn Header="Correo" Binding="{Binding Correo}" Width="200"/>
+                </DataGrid.Columns>
+
+            </DataGrid>
+
+        </Border>
+
+        <Grid Grid.Row="2" Margin="0,15,0,0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+            </Grid.ColumnDefinitions>
+
+            <Button x:Name="btnCerrar" Content="Cerrar"
+                    Grid.Column="0"
+                    Width="120"
+                    Height="40"
+                    Background="#E8A5A5"
+                    Foreground="White"
+                    BorderBrush="Transparent"
+                    HorizontalAlignment="Left"
+                    Click="BtnCerrar_Click" VerticalAlignment="Top"/>
+
+        </Grid>
+
+    </Grid>
+</Window>

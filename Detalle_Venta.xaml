@@ -1,0 +1,76 @@
+﻿<Window x:Class="Sistema_Inventario.Detalle_Venta"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Detalle de Venta"
+        WindowStyle="None"
+        
+        ResizeMode="NoResize"
+        Height="500" Width="800"
+        Background="#F5F1EA"
+        WindowStartupLocation="CenterScreen">
+
+    <Grid Margin="20">
+
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="Detalle de Venta"
+                   FontSize="24"
+                   FontFamily="Playfair Display"
+                   Foreground="#2B2B2B"
+                   Margin="0,0,0,15"/>
+
+        <Border Grid.Row="1"
+                Background="#FAF8F5"
+                CornerRadius="10"
+                Padding="10">
+
+            <DataGrid x:Name="dgDetalle" AutoGenerateColumns="False" IsReadOnly="True"
+                      Background="White">
+
+                <DataGrid.Columns>
+
+                    <DataGridTextColumn Header="Producto" Binding="{Binding Producto}" Width="*"/>
+                    <DataGridTextColumn Header="Cantidad" Binding="{Binding Cantidad}" Width="100"/>
+                    <DataGridTextColumn Header="Precio" Binding="{Binding Precio}" Width="100"/>
+                    <DataGridTextColumn Header="Subtotal" Binding="{Binding Subtotal}" Width="120"/>
+
+                </DataGrid.Columns>
+
+            </DataGrid>
+
+        </Border>
+        
+        <Grid Grid.Row="2" Margin="0,15,0,0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition/>
+                <ColumnDefinition/>
+            </Grid.ColumnDefinitions>
+            
+            <Button Content="Salir"
+                    Grid.Column="0"
+                    Width="120"
+                    Height="40"
+                    Background="#E8A5A5"
+                    BorderBrush="Transparent"
+                    HorizontalAlignment="Left" Click="Button_Click"/>
+
+            <Border Grid.Column="1"
+                    Background="#EFEAE4"
+                    CornerRadius="10"
+                    Padding="10"
+                    HorizontalAlignment="Right">
+
+                <TextBlock x:Name="txtTotal" Text="Total: $0.00"
+                           FontSize="18"
+                           FontWeight="Bold"
+                           Foreground="#2B2B2B"/>
+            </Border>
+
+        </Grid>
+
+    </Grid>
+</Window>

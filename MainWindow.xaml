@@ -1,0 +1,202 @@
+﻿<Window x:Class="Sistema_Inventario.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Librería"
+        Height="700" Width="1000"
+      
+        WindowStyle="None"
+        ResizeMode="NoResize"
+        WindowStartupLocation="CenterScreen"
+        Background="#F5F1EA">
+
+    <Grid>
+
+        <Border Margin="20" CornerRadius="15" Background="#FAF8F5">
+
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="80"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="320"/>
+                </Grid.ColumnDefinitions>
+
+                <StackPanel Background="#EFEAE4" Grid.Column="0">
+
+                    <TextBlock Text="&#xE80F;" FontFamily="Segoe MDL2 Assets" FontSize="24" HorizontalAlignment="Center"/>
+                    <TextBlock Text="Inicio" FontSize="10" HorizontalAlignment="Center" Foreground="#6B6B6B"/>
+
+                    <Button x:Name="btnInventario" Margin="8" Background="#EFEAE4" BorderBrush="#EFEAE4" Click="Button_Click_2">
+                        <StackPanel>
+                            <TextBlock Text="&#xE9D2;" FontFamily="Segoe MDL2 Assets" FontSize="24" HorizontalAlignment="Center"/>
+                            <TextBlock Text="Inventario" FontSize="10" HorizontalAlignment="Center"/>
+                        </StackPanel>
+                    </Button>
+
+                    <Button x:Name="btnVentas" Margin="8" Background="#EFEAE4" BorderBrush="#EFEAE4" Click="Button_Click_3">
+                        <StackPanel>
+                            <TextBlock Text="&#xE7BF;" FontFamily="Segoe MDL2 Assets" FontSize="24" HorizontalAlignment="Center"/>
+                            <TextBlock Text="Ventas" FontSize="10" HorizontalAlignment="Center"/>
+                        </StackPanel>
+                    </Button>
+
+                    <Button x:Name="btnHistorial" Margin="8" Background="#EFEAE4" BorderBrush="#EFEAE4" Click="Button_Click_4">
+                        <StackPanel>
+                            <TextBlock Text="&#xE823;" FontFamily="Segoe MDL2 Assets" FontSize="24" HorizontalAlignment="Center"/>
+                            <TextBlock FontSize="10" HorizontalAlignment="Center" TextAlignment="Center">
+                                Historial<LineBreak/>Ventas
+                            </TextBlock>
+                        </StackPanel>
+                    </Button>
+
+                    <Button x:Name="btnCompras" Margin="8" Background="#EFEAE4" BorderBrush="#EFEAE4" Click="Button_Click_5">
+                        <StackPanel>
+                            <TextBlock Text="&#xE8D1;" FontFamily="Segoe MDL2 Assets" FontSize="24" HorizontalAlignment="Center"/>
+                            <TextBlock Text="Compras" FontSize="10" HorizontalAlignment="Center"/>
+                        </StackPanel>
+                    </Button>
+
+                    <Button Margin="8" Background="#EFEAE4" BorderBrush="#EFEAE4" Click="btnHistorial_Compras">
+                        <StackPanel>
+                            <TextBlock Text="&#xE896;" FontFamily="Segoe MDL2 Assets" FontSize="24" HorizontalAlignment="Center"/>
+                            <TextBlock FontSize="10" HorizontalAlignment="Center" TextAlignment="Center">
+                                Historial<LineBreak/>Compras
+                            </TextBlock>
+                        </StackPanel>
+                    </Button>
+
+                    <Button Margin="8" Background="#EFEAE4" BorderBrush="#EFEAE4" Click="btnAgregar_Proveedor">
+                        <StackPanel>
+                            <TextBlock Text="&#xE8FA;" FontFamily="Segoe MDL2 Assets" FontSize="24" HorizontalAlignment="Center"/>
+                            <TextBlock FontSize="10" HorizontalAlignment="Center" TextAlignment="Center">
+                                Agregar<LineBreak/>Proveedor
+                            </TextBlock>
+                        </StackPanel>
+                    </Button>
+
+                    <Button x:Name="btnProveedores" Margin="8" Background="#EFEAE4" BorderBrush="#EFEAE4" Click="Button_Click_6">
+                        <StackPanel>
+                            <TextBlock Text="&#xE8B8;" FontFamily="Segoe MDL2 Assets" FontSize="24" HorizontalAlignment="Center"/>
+                            <TextBlock Text="Proveedores" FontSize="10" HorizontalAlignment="Center"/>
+                        </StackPanel>
+                    </Button>
+
+                    <Button Margin="8" Background="#EFEAE4" BorderBrush="#EFEAE4" Click="btnAgregar_Cliente">
+                        <StackPanel>
+                            <TextBlock Text="&#xE8FA;" FontFamily="Segoe MDL2 Assets" FontSize="24" HorizontalAlignment="Center"/>
+                            <TextBlock FontSize="10" HorizontalAlignment="Center" TextAlignment="Center">
+                                Agregar<LineBreak/>Cliente
+                            </TextBlock>
+                        </StackPanel>
+                    </Button>
+
+                    <Button x:Name="btnClientes" Margin="8" Background="#EFEAE4" BorderBrush="#EFEAE4" Click="Button_Click_7">
+                        <StackPanel>
+                            <TextBlock Text="&#xE77B;" FontFamily="Segoe MDL2 Assets" FontSize="24" HorizontalAlignment="Center"/>
+                            <TextBlock Text="Clientes" FontSize="10" HorizontalAlignment="Center"/>
+                        </StackPanel>
+                    </Button>
+
+                    <Button Margin="8" Background="#EFEAE4" BorderBrush="#EFEAE4" Click="Button_Click">
+                        <StackPanel>
+                            <TextBlock Text="&#xE7E8;" FontFamily="Segoe MDL2 Assets" FontSize="24" HorizontalAlignment="Center"/>
+                            <TextBlock Text="Salir" FontSize="10" HorizontalAlignment="Center"/>
+                        </StackPanel>
+                    </Button>
+
+                </StackPanel>
+
+                <Grid Grid.Column="1" Margin="25">
+
+                    <StackPanel Margin="0,0,-334,0">
+
+                        <TextBlock x:Name="lblUsuario"
+                                   FontSize="20"
+                                   HorizontalAlignment="Right"
+                                   Foreground="#6B6B6B"
+                                   Margin="0,0,0,10"/>
+
+                        <TextBlock Text="The Homeless Corner"
+                                   FontSize="32"
+                                   FontFamily="Playfair Display"
+                                   Foreground="#2B2B2B"/>
+
+                        <TextBlock Text="Panel general del sistema"
+                                   Foreground="#6B6B6B"
+                                   Margin="0,0,0,25"/>
+                        <WrapPanel Width="849">
+
+                            <Border Background="#EFEAE4" CornerRadius="10" Padding="15" Margin="5" Width="140">
+                                <StackPanel>
+                                    <TextBlock x:Name="lblLibros" Text="0" FontSize="20" FontWeight="Bold"/>
+                                    <TextBlock Text="Libros"/>
+                                </StackPanel>
+                            </Border>
+
+                            <Border Background="#EFEAE4" CornerRadius="10" Padding="15" Margin="5" Width="140">
+                                <StackPanel>
+                                    <TextBlock x:Name="lblVentasHoy" Text="$0" FontSize="20" FontWeight="Bold"/>
+                                    <TextBlock Text="Ventas hoy"/>
+                                </StackPanel>
+                            </Border>
+
+                            <Border Background="#EFEAE4" CornerRadius="10" Padding="15" Margin="5" Width="140">
+                                <StackPanel>
+                                    <TextBlock x:Name="lblStockBajo" Text="0" FontSize="20" FontWeight="Bold"/>
+                                    <TextBlock Text="Stock bajo"/>
+                                </StackPanel>
+                            </Border>
+
+                            <Border Background="#EFEAE4" CornerRadius="10" Padding="15" Margin="5" Width="140">
+                                <StackPanel>
+                                    <TextBlock x:Name="lblClientes" Text="0" FontSize="20" FontWeight="Bold"/>
+                                    <TextBlock Text="Clientes"/>
+                                </StackPanel>
+                            </Border>
+
+                            <Border Background="#EFEAE4" CornerRadius="10" Padding="15" Margin="5" Width="140">
+                                <StackPanel>
+                                    <TextBlock x:Name="lblProveedores" Text="0" FontSize="20" FontWeight="Bold"/>
+                                    <TextBlock Text="Proveedores"/>
+                                </StackPanel>
+                            </Border>
+
+                        </WrapPanel>
+
+                        <WrapPanel Margin="0,10">
+
+                            <Border Background="#EFEAE4" CornerRadius="10" Padding="15" Margin="5" Width="200">
+                                <StackPanel>
+                                    <TextBlock x:Name="lblVentasTotal" Text="$0" FontSize="20" FontWeight="Bold"/>
+                                    <TextBlock Text="Ventas totales"/>
+                                </StackPanel>
+                            </Border>
+
+                            <Border Background="#EFEAE4" CornerRadius="10" Padding="15" Margin="5" Width="200">
+                                <StackPanel>
+                                    <TextBlock x:Name="lblComprasTotal" Text="$0" FontSize="20" FontWeight="Bold"/>
+                                    <TextBlock Text="Compras totales"/>
+                                </StackPanel>
+                            </Border>
+
+                        </WrapPanel>
+
+                        <TextBlock Text="Actividad reciente"
+                                   FontSize="18"
+                                   Margin="0,20,0,10"/>
+
+                        <Border Background="#EFEAE4" CornerRadius="10" Padding="10">
+                            <StackPanel x:Name="panelActividad"/>
+                        </Border>
+
+                    </StackPanel>
+
+                </Grid>
+
+
+
+            </Grid>
+
+        </Border>
+
+    </Grid>
+</Window>

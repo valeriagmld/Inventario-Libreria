@@ -1,0 +1,83 @@
+﻿<Window x:Class="Sistema_Inventario.Proveedores"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Nuevo Proveedor"
+        WindowStyle="None"
+        
+        ResizeMode="NoResize"
+        Height="518" Width="600"
+        Background="#F5F1EA"
+        WindowStartupLocation="CenterScreen">
+
+    <Grid>
+
+        <Border Background="#FAF8F5"
+                CornerRadius="15"
+                Padding="30"
+                Margin="30">
+
+            <StackPanel>
+
+                <TextBlock Text="Registrar Proveedor"
+                           FontSize="26"
+                           FontFamily="Playfair Display"
+                           Foreground="#2B2B2B"
+                           Margin="0,0,0,20"/>
+                
+                <TextBlock Text="Nombre del proveedor"/>
+                <TextBox x:Name="txtNombre"
+                         Height="35"
+                         Margin="0,5,0,10"
+                         Background="#EFEAE4"
+                         BorderBrush="#E0D8CF"/>
+
+                <TextBlock Text="Empresa / Editorial"/>
+                <TextBox x:Name="txtEmpresa"
+                         Height="35"
+                         Margin="0,5,0,10"
+                         Background="#EFEAE4"
+                         BorderBrush="#E0D8CF"/>
+
+                <TextBlock Text="Teléfono"/>
+                <TextBox x:Name="txtTelefono"
+                         Height="35"
+                         Margin="0,5,0,10"
+                         Background="#EFEAE4"
+                         BorderBrush="#E0D8CF"/>
+
+                <TextBlock Text="Correo"/>
+                <TextBox x:Name="txtCorreo"
+                         Height="35"
+                         Margin="0,5,0,20"
+                         Background="#EFEAE4"
+                         BorderBrush="#E0D8CF"/>
+
+                <StackPanel Orientation="Horizontal"
+                            HorizontalAlignment="Center">
+
+                    <Button Content="Cancelar"
+                            Width="110"
+                            Height="40"
+                            Margin="10"
+                            Background="#E8A5A5"
+                            Foreground="White"
+                            BorderBrush="Transparent"
+                            Click="Cancelar_Click"/>
+
+                    <Button Content="Guardar"
+                            Width="110"
+                            Height="40"
+                            Margin="10"
+                            Background="#C84B4B"
+                            Foreground="White"
+                            BorderBrush="Transparent"
+                            Click="Guardar_Click"/>
+
+                </StackPanel>
+
+            </StackPanel>
+
+        </Border>
+
+    </Grid>
+</Window>
